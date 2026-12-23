@@ -24,6 +24,15 @@ I’m 29 y.o. Software Developer.
 
 ---
 
+### :rocket: &nbsp; Open Source Contributions :
+
+| Project | Pull Request | Status |
+| :--- | :--- | :--- |
+| [e2e-inc/e2e](https://github.com/e2e-inc/e2e) | [#4167 — fix(expect): compare ArrayBuffer and DataView bytes in toEqual](https://github.com/e2e-inc/e2e/pull/4167) | ✅ Merged |
+| [dreamshiftdev/dreamshift](https://github.com/dreamshiftdev/dreamshift) | [#7242 — Shared server: keep removed person’s chats quiet on the clock](https://github.com/dreamshiftdev/dreamshift/pull/7242) | 🟡 Open |
+
+---
+
 ### :hammer_and_wrench: Languages and Tools :
 <div>
   <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
