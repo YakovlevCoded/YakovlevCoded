@@ -30,8 +30,17 @@ I’m 29 y.o. Software Developer.
 | :--- | :--- | :--- |
 | [e2e-inc/e2e](https://github.com/e2e-inc/e2e) | [#4167 — fix(expect): compare ArrayBuffer and DataView bytes in toEqual](https://github.com/e2e-inc/e2e/pull/4167) | ✅ Merged |
 | [dreamshiftdev/dreamshift](https://github.com/dreamshiftdev/dreamshift) | [#7242 — Shared server: keep removed person’s chats quiet on the clock](https://github.com/dreamshiftdev/dreamshift/pull/7242) | 🟡 Open |
+| [prooflinedev/sdk-python](https://github.com/prooflinedev/sdk-python) | [#225 — Add review_annotations for GitHub Actions workflow annotations](https://github.com/prooflinedev/sdk-python/pull/225) | 🟡 Open |
+| [raycast/extensions](https://github.com/raycast/extensions) | [#33327 — \[Model Context Protocol Registry\] Add Postmately](https://github.com/raycast/extensions/pull/33327) | ✅ Merged |
 | [reactchartjs/react-chartjs-2](https://github.com/reactchartjs/react-chartjs-2) | [#640 — React16 & Chart.js 3.x support](https://github.com/reactchartjs/react-chartjs-2/pull/640) | ✅ Merged |
 | [reactchartjs/react-chartjs-2](https://github.com/reactchartjs/react-chartjs-2) | [#642 — Update examples](https://github.com/reactchartjs/react-chartjs-2/pull/642) | ✅ Merged |
+| [cube-js/cube](https://github.com/cube-js/cube) | [#818 — fix(cubejs-client-vue): added deep watch at query props object in Vue QueryBuilder](https://github.com/cube-js/cube/pull/818) | ✅ Merged |
+| [cube-js/cube](https://github.com/cube-js/cube) | [#838 — fix: filter out falsy members](https://github.com/cube-js/cube/pull/838) | ✅ Merged |
+| [cube-js/cube](https://github.com/cube-js/cube) | [#1569 — examples(external-rollups): use Cube Store for pre-aggregations](https://github.com/cube-js/cube/pull/1569) | ✅ Merged |
+| [cube-js/cube](https://github.com/cube-js/cube) | [#3362 — docs: use MDX across documentation](https://github.com/cube-js/cube/pull/3362) | ✅ Merged |
+| [cube-js/cube](https://github.com/cube-js/cube) | [#3400 — feat(docs): feedback block](https://github.com/cube-js/cube/pull/3400) | ✅ Merged |
+| [cube-js/cube](https://github.com/cube-js/cube) | [#3423 — fix(docs): formulas rendering in MDX](https://github.com/cube-js/cube/pull/3423) | ✅ Merged |
+| [cube-js/cube](https://github.com/cube-js/cube) | [#3430 — chore(docs): transform content headers to links](https://github.com/cube-js/cube/pull/3430) | ✅ Merged |
 | [cube-js/awesome-tools](https://github.com/cube-js/awesome-tools) | [#40 — Comparison pages](https://github.com/cube-js/awesome-tools/pull/40) | 🟡 Open |
 
 ---
