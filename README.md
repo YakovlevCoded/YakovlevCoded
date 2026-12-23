@@ -30,6 +30,9 @@ I’m 29 y.o. Software Developer.
 | :--- | :--- | :--- |
 | [e2e-inc/e2e](https://github.com/e2e-inc/e2e) | [#4167 — fix(expect): compare ArrayBuffer and DataView bytes in toEqual](https://github.com/e2e-inc/e2e/pull/4167) | ✅ Merged |
 | [dreamshiftdev/dreamshift](https://github.com/dreamshiftdev/dreamshift) | [#7242 — Shared server: keep removed person’s chats quiet on the clock](https://github.com/dreamshiftdev/dreamshift/pull/7242) | 🟡 Open |
+| [reactchartjs/react-chartjs-2](https://github.com/reactchartjs/react-chartjs-2) | [#640 — React16 & Chart.js 3.x support](https://github.com/reactchartjs/react-chartjs-2/pull/640) | ✅ Merged |
+| [reactchartjs/react-chartjs-2](https://github.com/reactchartjs/react-chartjs-2) | [#642 — Update examples](https://github.com/reactchartjs/react-chartjs-2/pull/642) | ✅ Merged |
+| [cube-js/awesome-tools](https://github.com/cube-js/awesome-tools) | [#40 — Comparison pages](https://github.com/cube-js/awesome-tools/pull/40) | 🟡 Open |
 
 ---
 
